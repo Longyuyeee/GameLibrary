@@ -64,6 +64,20 @@
 
 **黑水港（Blackwater Port）**：在 1.18.8《Heir to the Throne》中，守到回合上限与击败敌方首领都是胜利路径。两路结转比例均为 **40%**，但守满不启用提前结束奖励，击败首领启用。这不等于击败首领必有固定奖金，也不保证两路进下一章时拥有相同黄金：还需看结束时回合、剩余金与下一关模式。追杀首领可能花更多征募金并承担老兵折损；预计早胜金额与老兵存续应分别比较。来源：[黑水港关卡 WML](https://github.com/wesnoth/wesnoth/blob/1.18.8/data/campaigns/Heir_To_The_Throne/scenarios/02_Blackwater_Port.cfg) · [WML 胜利和结转参数](https://wiki.wesnoth.org/DirectActionsWML)。
 
+### 4.1 黑水港 → 阿尔杜因岛：加法结转与召回名单（1.18.8）
+
+| 难度 | 黑水港回合上限 | 阿尔杜因岛玩家基准金 | 击败 Mokolo Qimur 额外加入 |
+|---|---:|---:|---|
+| Easy | 12 | 130 | — |
+| Normal | 12 | 120 | — |
+| Challenging | 9 | 110 | 骑士 Simyr（忠诚、聪慧） |
+
+两条胜利路径都用加法结转：**下一关基准金 ＋ 结算时（现金＋适用的早胜奖金）的 40%**，不是「基准金与结转金取大」。守到上限也能结转，但不拿早胜奖金；仅 Challenging 击败首领会把 Simyr 加入名单；守满不触发这项奖励。黑水港地图有 17 个村庄格，按关卡的默认收入和引擎结算，每个剩余回合计 **17 × 1 ＋ 2＝19 金**，不是只数玩家占领的村庄。
+
+**算例（按源码推算，未实测）**：Challenging 第 6 回合斩首，若当时有 43 金，剩 3 回合值 57 金，结转 (43＋57) × 40%＝40，下关开局 **150 金**，另有 Simyr。若同难度守满且剩 75 金，结转 30，下关开局 **140 金**，不获 Simyr。现在能否多花 10 金换一次冒险不能只看奖金，还要把招募成本与老兵损失算进去。复测应在下一关消费前记录结算金、剩余回合及召回名单，另用 Normal 斩首验证「有早胜奖金」和「获得骑士」是两个条件。
+
+来源：[黑水港关卡](https://github.com/wesnoth/wesnoth/blob/1.18.8/data/campaigns/Heir_To_The_Throne/scenarios/02_Blackwater_Port.cfg) · [阿尔杜因岛关卡](https://github.com/wesnoth/wesnoth/blob/1.18.8/data/campaigns/Heir_To_The_Throne/scenarios/03_The_Isle_of_Alduin.cfg) · [黑水港地图](https://github.com/wesnoth/wesnoth/blob/1.18.8/data/campaigns/Heir_To_The_Throne/maps/02_Blackwater_Port.map) · [引擎结算](https://github.com/wesnoth/wesnoth/blob/1.18.8/src/carryover_show_gold.cpp)。
+
 ## 5. 开源创作：地图、时代和战役不是同一件事
 
 | 层 | 功能与范围 |
