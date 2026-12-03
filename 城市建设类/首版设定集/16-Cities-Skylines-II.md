@@ -1,6 +1,6 @@
 # 都市天际线 2（Cities: Skylines II）｜GameDocs 游戏设计档案
 
-> **首版专题，未全量验收。** PC 版于 2023-10-24 发售，Colossal Order 首发开发，Paradox Interactive 发行；Iceflake Studios 于 2026 年初接手开发。本页以 2026-11-10 发布的 **PC 1.6.4f1（Seasonal Shift）** 为记录截止构建，并保留 2023 年设计日志、2024 年 Economy 2.0 与 **1.6.2f1** 的已知变更。未运行游戏，规则出处、演算与待做实验分别标记；不把模组行为、主机平台或预告写成本体正式规则。[PC 上线公告](https://www.paradoxinteractive.com/media/press-releases/paradox-interactive/build-your-world-without-limits-in-cities-skylines-ii-available-now-on-pc) · [开发交接](https://www.paradoxinteractive.com/games/cities-skylines-ii/news/an-update-on-cities-skylines-ii) · [正式补丁总表](https://steamcommunity.com/app/949230/announcements/)
+> **首版专题，未全量验收。** PC 版于 2023-10-24 发售，Colossal Order 首发开发，Paradox Interactive 发行；Iceflake Studios 于 2026 年初接手开发。本页以 2026-11-10 发布的 **PC 1.6.4f1（Seasonal Shift）** 为首版记录基线，第四节补录 **2026-12-02 的 PC 1.7.0f1**，并保留 2023 年设计日志、2024 年 Economy 2.0 与 **1.6.2f1** 的已知变更。未运行游戏，规则出处、演算与待做实验分别标记；不把模组行为、主机平台或预告写成本体正式规则。[PC 上线公告](https://www.paradoxinteractive.com/media/press-releases/paradox-interactive/build-your-world-without-limits-in-cities-skylines-ii-available-now-on-pc) · [开发交接](https://www.paradoxinteractive.com/games/cities-skylines-ii/news/an-update-on-cities-skylines-ii) · [正式补丁总表](https://steamcommunity.com/app/949230/announcements/)
 
 [城市建设首版索引](./README.md) · [城市建设总览](../_index.md) · [全局采集守则](../../采集策略/GameDocs采集守则.md) · [初代独立档案](../都市天际线/游戏概览.md)
 
@@ -63,12 +63,21 @@
 | 2026 年初 | Iceflake Studios 正式接手开发 | 第一版设计基线仍标 Colossal Order，不能用后期署名覆盖历史 |
 | 2026-09-15，1.6.2f1 | 垃圾运输、居民财务判断和公司租赁规则调整 | 服务改善和幸福修订不能按同一因果理解 |
 | 2026-11-10，1.6.4f1 | Seasonal Shift 上线，修复部分城市公司缺实体建筑仍过多、水电站异常，更新升频组件并刷新基准存档 | 未运行基准或实测住宅；不承诺帧率、模拟速度或所有严重问题解决 |
+| 2026-12-02，1.7.0f1 | PC《Park Adventures》上市，同日免费更新重做休闲选择和公园维护 | 访客容量与派车阈值不是付费公园票价；本节未做模拟回放 |
 
 [3 月模组更新](https://colossalorder.fi/news/beach-properties-asset-pack-modding-wavelet-patch/) · [4 月回应](https://www.paradoxinteractive.com/games/cities-skylines-ii/news/the-way-forward-update) · [自行车补丁](https://www.paradoxinteractive.com/games/cities-skylines-ii/news/bike-patch-notes) · [Asset Mods](https://www.paradoxinteractive.com/games/cities-skylines-ii/news/asset-mods-patch-notes) · [11 月正式日志和回顾](https://steamcommunity.com/app/949230/announcements/) / [City Corner #15](https://www.paradoxinteractive.com/games/cities-skylines-ii/news/the-road-so-far)
 
 **历史评测保留。** 旧策略记录「褒贬不一、53%」但未标日期、分母、语言或来源口径，继续作为历史待核数据。性能、模组缺席与付费争议是原档提出的调查方向；现有公告足以建立时间线，但不能证明哪件事造成多少好评变化。要做因果对照，先为同一平台整理按版本日期截取的同口径样本，区分首发、新近及补丁评论。
 
-**预告，不计入上述正式基线。** 2026-11-10 发行公告把 PC 的 Park Adventures 定在 **2026-12-02**；公布了模块化公园等付费内容。10 月开发日志另说休闲模拟重做会进入免费本体。保留这两条不同分发线，待正式补丁与实际版本出来再核对容量、排队或途中活动是否按说明上线；不把开放测试或计划当成正服机制。[上线预告](https://www.paradoxinteractive.com/media/press-releases/paradox-interactive/iceflake-studios-first-original-expansion-for-cities-skylines-ii-to-land-on-december-2) · [免费本体与扩展的划分](https://www.paradoxinteractive.com/games/cities-skylines-ii/news/designing-park-adventures)
+**历史预告，早于 1.7.0f1 上线。** 2026-11-10 发行公告把 PC 的 Park Adventures 定在 **2026-12-02**；公布了模块化公园等付费内容。10 月开发日志另说休闲模拟重做会进入免费本体。保留这两条不同分发线，正式补丁上线前尚待核对容量、排队或途中活动；实际规则见下；不把开放测试或计划当成正服机制。[上线预告](https://www.paradoxinteractive.com/media/press-releases/paradox-interactive/iceflake-studios-first-original-expansion-for-cities-skylines-ii-to-land-on-december-2) · [免费本体与扩展的划分](https://www.paradoxinteractive.com/games/cities-skylines-ii/news/designing-park-adventures)
+
+### 4.1 1.7.0f1 正式上线：休闲去向与公园经营分别记账
+
+- **免费本体。** 餐厅、商店等休闲建筑新增访客容量，面板显示当前人数。市民考虑可用闲暇和拥挤程度，过度拥挤的地点可能被避开；也可以沿途短暂停留使用设有活动点的道具。访客吸引力（Visitor Appeal）随建筑效率变化，不是更名后的游客吸引力（Tourist Appeal）。公园与休闲服务从里程碑 4 提前至 2。
+- **免费维护变化。** 公园维护度高于 75% 时保持满效率；低于 80% 时触发派车（原派车线为 90%）。若真实维护值是 78%，按公告可处于「已经达到派车条件、尚未掉效率」区间；这不是实机结果，不把 75%／80% 等于边界、界面取整或效率下降量写成已测。
+- **付费扩展。** Steam 与 Microsoft Store 的 PC 版增加可划定公园区、园区升级、票价、人员与维护预算以及全市／单园区损益。不要把该套营收和园区管理归给只装了免费补丁的存档。
+
+来源：[Iceflake 正式 1.7.0f1 公告](https://steamcommunity.com/app/949230/announcements/) · [发行公告](https://www.paradoxinteractive.com/media/press-releases/paradox-interactive/park-adventures-the-new-expansion-for-cities-skylines-ii-is-available-today)。精确拥挤阈值、目的地权重和维护临界点的界面表现仍待实测。
 
 ## 五、相邻设计与下一批证据
 
