@@ -1,5 +1,7 @@
 # 星露谷物语(Stardew Valley) 游戏系统数据采集报告
 
+> **状态：已收编（2026-12-24）**——经济部分并入 `数值数据/经济数据总览.md`；作物/畜牧部分并入 `数值数据/作物数据总览.md` 与 `数值数据/动物怪物数据总览.md`。本档保留为 PR #1 原始采集存档，内容以已收编文档（含官方 Wiki 勘误）为准。
+
 > 信息来源：Stardew Valley 官方 Wiki (stardewvalleywiki.com) 及多方攻略
 > 采集日期：2026-06-03
 
@@ -721,3 +723,5 @@
 ---
 
 *本报告基于 Stardew Valley 官方 Wiki (https://stardewvalleywiki.com) 及社区攻略数据整理，适用于游戏最新版本。*
+
+> AI生成
