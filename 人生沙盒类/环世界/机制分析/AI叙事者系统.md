@@ -1,7 +1,7 @@
 # AI叙事者系统 — 环世界
 
 > 游戏版本: RimWorld v1.5+ (Steam, 2018)
-> 数据来源: [RimWorld Wiki - AI Storytellers](https://rimworldwiki.com/wiki/AI_Storytellers)
+> 数据来源: [RimWorld Wiki - AI Storytellers](https://rimworldwiki.com/wiki/AI_Storytellers)（2026-12 实抓核实难度默认值、适应分数与承诺模式）
 
 ---
 
@@ -30,8 +30,8 @@
 | **殖民地财富(Wealth)** | **最大** | 建筑物+地板+物品+尸体——**一切都有财富值** |
 | 殖民者数量 | 中 | 更多人口=更大威胁 |
 | 时间(从开局) | 中 | 随游戏时间缓慢递增 |
-| 难度系数 | ×0.3-2.2 | 从Community Builder到Losing is Fun |
-| 适应分数(Adaptation) | 自动调节 | 你做得越好→威胁越大/你受了损失→威胁缓和 |
+| 难度系数 | ×0.3-2.2 | 从Community Builder到Losing is Fun（自定义可 0-500%） |
+| 适应分数(Adaptation) | 自动调节 | 你做得越好→威胁越大/你受了损失→威胁缓和；成长速率与影响力度均可调 |
 
 ### 财富-威胁循环
 
@@ -79,3 +79,5 @@
 ---
 
 > 跨品类对比: RimWorld的AI叙事者是游戏设计中独一无二的存在——它不是一个固定的"难度曲线"，而是一个**自适应的戏剧张力调节器**。与CK3的"事件驱动叙事"不同——RimWorld的叙事来自"AI算法×玩家反应×随机事件"的涌现。
+
+> AI生成
