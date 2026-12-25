@@ -2,7 +2,7 @@
 
 [工厂自动化类](../_index.md) · [十款索引](./README.md)
 
-> 状态：**首版，未通过 v2.9 全量验收**。Fire Hose Games 开发与发行，本文固定 Steam **1.0「Going Up」首发快照，2024-11-07**；Xbox 与 PS5 只在官方明确说明时列为平台差异。不是当前所有构建的状态，不将 EA 公开数据默认继承到 1.0。 [Steam 商品页](https://store.steampowered.com/app/1457320/) · [开发者完整 1.0 日志](https://techtonicagame.com/techtonica-1-0-going-up-out-today-34-off-for-launch-week/) · [同源 Steam 公告](https://steamcommunity.com/app/1457320/allnews/)
+> 状态：**✅ 已升级为全量归档（2026-12-25，阶段 C1）**——本页内容已拆分迁移至 [Techtonica 全量档案](../Techtonica/游戏概览.md)（概览+机制分析 9 篇+数值数据 9 篇+特色文档 2 篇），本页保留为研究底稿与升级前基线快照。Fire Hose Games 开发与发行，本文固定 Steam **1.0「Going Up」首发快照，2024-11-07**；Xbox 与 PS5 只在官方明确说明时列为平台差异。不是当前所有构建的状态，不将 EA 公开数据默认继承到 1.0。 [Steam 商品页](https://store.steampowered.com/app/1457320/) · [开发者完整 1.0 日志](https://techtonicagame.com/techtonica-1-0-going-up-out-today-34-off-for-launch-week/) · [同源 Steam 公告](https://steamcommunity.com/app/1457320/allnews/)
 
 ## 一、工厂扩展同时是地下路径的扩展
 
@@ -63,3 +63,5 @@
 ---
 
 [上一轮](./05-Captain-of-Industry.md) · [十款索引](./README.md) · [下一轮](./07-Infinifactory.md)
+
+> AI生成
