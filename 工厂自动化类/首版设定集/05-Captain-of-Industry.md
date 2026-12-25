@@ -2,7 +2,7 @@
 
 [工厂自动化类](../_index.md) · [十款索引](./README.md)
 
-> 状态：**首版，未通过 v2.9 全量验收**。MaFi Games，PC Steam；2022-05-31 开始抢先体验。本文固定为 **Update 4.3／v0.8.8（2026-11-02）** 及官方同一页面列出的热修 **v0.8.8d（2026-11-08）**；4.1、4.2 仅用于列出有出处的改动背景，不承诺未逐项复查的旧率值仍适用。基础游戏，不把 Trains expansion DLC 或社区模组混入。 [Steam 商品页](https://store.steampowered.com/app/1594320/) · [官方主页](https://coigame.com/) · [v0.8.8 补丁记录](https://coigame.com/Changelog) · [4.3 发布说明](https://coigame.com/Blog/update4-3-is-out)
+> 状态：**✅ 已升级为全量归档（2026-12-25，阶段 C1）**——本页内容已拆分迁移至 [工业巨头全量档案](../工业巨头/游戏概览.md)（概览+机制分析 9 篇+数值数据 9 篇+特色文档 2 篇），本页保留为研究底稿与升级前基线快照。MaFi Games，PC Steam；2022-05-31 开始抢先体验。本文固定为 **Update 4.3／v0.8.8（2026-11-02）** 及官方同一页面列出的热修 **v0.8.8d（2026-11-08）**；4.1、4.2 仅用于列出有出处的改动背景，不承诺未逐项复查的旧率值仍适用。基础游戏，不把 Trains expansion DLC 或社区模组混入。 [Steam 商品页](https://store.steampowered.com/app/1594320/) · [官方主页](https://coigame.com/) · [v0.8.8 补丁记录](https://coigame.com/Changelog) · [4.3 发布说明](https://coigame.com/Blog/update4-3-is-out)
 
 ## 一、岛屿既是资源表，也是正在变化的工地
 
@@ -80,3 +80,5 @@ Update 4.1 加入基于运输任务的列车网，包括保留容量、等候设
 ---
 
 [上一轮](./04-shapez-2.md) · [十款索引](./README.md) · [下一轮](./06-Techtonica.md)
+
+> AI生成
