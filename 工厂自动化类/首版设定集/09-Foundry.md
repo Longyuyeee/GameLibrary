@@ -2,7 +2,7 @@
 
 [工厂自动化类](../_index.md) · [十款索引](./README.md)
 
-> 状态：首版，未通过 v2.9 全量验收。固定口径：Steam Windows Early Access，2026-04-28 正式开放的 Update 4「Rails & Reactors」首发快照。2024-05-02 为 EA 首发而非 1.0。Update 2 Galactic Commerce 是已实装前序；Update 4 热修、Update 5 Experimental、模组、itch 旧版与 Founder’s Edition 外观内容不得混入首发数据。
+> 状态：**✅ 已升级为全量归档（2026-12-25，阶段 C1）**——本页内容已拆分迁移至 [FOUNDRY 全量档案](../FOUNDRY/游戏概览.md)（概览+机制分析 9 篇+数值数据 9 篇+特色文档 2 篇），本页保留为研究底稿与升级前基线快照。固定口径：Steam Windows Early Access，2026-04-28 正式开放的 Update 4「Rails & Reactors」首发快照。2024-05-02 为 EA 首发而非 1.0。Update 2 Galactic Commerce 是已实装前序；Update 4 热修、Update 5 Experimental、模组、itch 旧版与 Founder’s Edition 外观内容不得混入首发数据。
 
 ## 1. 世界与制造的方向
 
@@ -77,3 +77,5 @@
 ---
 
 [上一轮](./08-The-Planet-Crafter.md) · [十款索引](./README.md) · [下一轮](./10-Oddsparks.md)
+
+> AI生成
