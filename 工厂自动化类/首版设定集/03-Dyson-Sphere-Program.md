@@ -2,7 +2,7 @@
 
 [工厂自动化类](../_index.md) · [十款索引](./README.md)
 
-> 状态：**首版，未通过 v2.9 全量验收**。平台及范围：PC 抢先体验，开发 Youthcat Studio，发行 Gamera Games。黑雾设计固定于 2023-12-15 的 **0.10.28.20729** 上线资料；生产定量单列为社区固定快照 **0.10.29.21950** 的算例，不反推黑雾首发数值，也不称二者为最新版。文中的“无黑雾基线”指关闭黑雾的生产循环，不把它与旧版存档的全部规则画等号。[发行页](https://store.steampowered.com/app/1366540/Dyson_Sphere_Program/) · [黑雾首发补丁](https://steamcommunity.com/games/1366540/announcements/detail/3887233545927082162) · [可追溯的 0.10.29.21950 数据快照说明](https://github.com/Sandman-Ren/Dyson-Sphere-Program-Helper/blob/main/docs/data-pipeline.md)
+> 状态：**✅ 已升级为全量归档（2026-12-25，阶段 C1）**——本页内容已拆分迁移至 [戴森球计划全量档案](../戴森球计划/游戏概览.md)（概览+机制分析 9 篇+数值数据 9 篇+特色文档 2 篇），本页保留为研究底稿与升级前基线快照。平台及范围：PC 抢先体验，开发 Youthcat Studio，发行 Gamera Games。黑雾设计固定于 2023-12-15 的 **0.10.28.20729** 上线资料；生产定量单列为社区固定快照 **0.10.29.21950** 的算例，不反推黑雾首发数值，也不称二者为最新版。文中的“无黑雾基线”指关闭黑雾的生产循环，不把它与旧版存档的全部规则画等号。[发行页](https://store.steampowered.com/app/1366540/Dyson_Sphere_Program/) · [黑雾首发补丁](https://steamcommunity.com/games/1366540/announcements/detail/3887233545927082162) · [可追溯的 0.10.29.21950 数据快照说明](https://github.com/Sandman-Ren/Dyson-Sphere-Program-Helper/blob/main/docs/data-pipeline.md)
 
 ## 一、循环：一处矿脉走向恒星级基础设施
 
@@ -90,3 +90,5 @@
 ---
 
 [上一轮](./02-Satisfactory.md) · [十款索引](./README.md) · [下一轮](./04-shapez-2.md)
+
+> AI生成
