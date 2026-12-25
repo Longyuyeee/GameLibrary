@@ -2,7 +2,7 @@
 
 [工厂自动化类](../_index.md) · [十款索引](./README.md)
 
-> 状态：**首版，未通过 v2.9 全量验收**。本文的规则和变更数值以 Steam **1.0 首发（2026-04-23）**为基准，单列 1.2 蓝图迁移，不把两个版本的说明拼成一套规则。开发者为 tobspr Games，Steam 商品页列 tobspr Games、Gamirror Games 为发行商。仅讨论基础游戏；预设、模组和 Supporter Edition 不作为默认。 [开发者官网](https://shapez2.com/) · [Steam](https://store.steampowered.com/app/2162800/) · [1.0 发布公告](https://steamcommunity.com/games/2162800/announcements/detail/518618855026721216) · [开发者同步公告](https://www.reddit.com/r/shapezio/comments/1stgpsz/shapez_2_10_is_out_now/)
+> 状态：**✅ 已升级为全量归档（2026-12-25，阶段 C1）**——本页内容已拆分迁移至 [shapez 2 全量档案](../shapez 2/游戏概览.md)（概览+机制分析 9 篇+数值数据 9 篇+特色文档 2 篇），本页保留为研究底稿与升级前基线快照。本文的规则和变更数值以 Steam **1.0 首发（2026-04-23）**为基准，单列 1.2 蓝图迁移，不把两个版本的说明拼成一套规则。开发者为 tobspr Games，Steam 商品页列 tobspr Games、Gamirror Games 为发行商。仅讨论基础游戏；预设、模组和 Supporter Edition 不作为默认。 [开发者官网](https://shapez2.com/) · [Steam](https://store.steampowered.com/app/2162800/) · [1.0 发布公告](https://steamcommunity.com/games/2162800/announcements/detail/518618855026721216) · [开发者同步公告](https://www.reddit.com/r/shapezio/comments/1stgpsz/shapez_2_10_is_out_now/)
 
 ## 一、工厂生产的是结构，不只是数量
 
@@ -67,3 +67,5 @@
 ---
 
 [上一轮](./03-Dyson-Sphere-Program.md) · [十款索引](./README.md) · [下一轮](./05-Captain-of-Industry.md)
+
+> AI生成
