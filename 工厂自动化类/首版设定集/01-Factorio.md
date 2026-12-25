@@ -2,7 +2,7 @@
 
 [工厂自动化类](../_index.md) · [十款索引](./README.md)
 
-> 状态：**首版，未通过 v2.9 全量验收**。数值以 PC 基础游戏 **2.0.72** 为固定基线；明确标注的《Space Age》采用同一主版本的扩展规则。非“当前最新版”说明，亦不纳入 1.1、2.1 或模组数据。开发商 Wube Software；本体运营、2.0 更新与扩展内容见[官方发布说明](https://factorio.com/blog/post/fff-418)及[扩展内容页](https://www.factorio.com/game/content-space-age)。
+> 状态：**✅ 已升级为全量归档（2026-12-25，阶段 C1）**——本页内容已拆分迁移至 [异星工厂全量档案](../异星工厂/游戏概览.md)（概览+机制分析 9 篇+数值数据 9 篇+特色文档 2 篇），本页保留为研究底稿与升级前基线快照。数值以 PC 基础游戏 **2.0.72** 为固定基线；明确标注的《Space Age》采用同一主版本的扩展规则。非“当前最新版”说明，亦不纳入 1.1、2.1 或模组数据。开发商 Wube Software；本体运营、2.0 更新与扩展内容见[官方发布说明](https://factorio.com/blog/post/fff-418)及[扩展内容页](https://www.factorio.com/game/content-space-age)。
 
 ## 一、核心循环与设计问题
 
@@ -94,3 +94,5 @@
 ---
 
 [十款索引](./README.md) · [下一轮](./02-Satisfactory.md)
+
+> AI生成
