@@ -2,7 +2,7 @@
 
 [工厂自动化类](../_index.md) · [十款索引](./README.md)
 
-> 状态：首版，未通过 v2.9 全量验收。固定口径：2025-05-27 发布的 Steam Windows 1.0 正式本体、Default 世界设置。PC、PS5、Xbox Series 同期推出，但下列环境和实测计划不跨平台合并。旧 EA 存档不能在 1.0 接续；Coaster Tracks、Deluxe 外观、模组和 v1.0.S61586 等后续 beta 不作本体默认规则。[Steam 商店][store] [1.0 公告][r1]
+> 状态：**✅ 已升级为全量归档（2026-12-25，阶段 C1）**——本页内容已拆分迁移至 [Oddsparks 全量档案](../Oddsparks/游戏概览.md)（概览+机制分析 9 篇+数值数据 9 篇+特色文档 2 篇），本页保留为研究底稿与升级前基线快照。固定口径：2025-05-27 发布的 Steam Windows 1.0 正式本体、Default 世界设置。PC、PS5、Xbox Series 同期推出，但下列环境和实测计划不跨平台合并。旧 EA 存档不能在 1.0 接续；Coaster Tracks、Deluxe 外观、模组和 v1.0.S61586 等后续 beta 不作本体默认规则。[Steam 商店][store] [1.0 公告][r1]
 
 ## 1. 生产对象本身也是运力
 
@@ -73,3 +73,5 @@ Corrupted Ruins 的基地产生被攻击风险，Hostility Overlay 可用来查�
 ---
 
 [上一轮](./09-Foundry.md) · [十款索引](./README.md)
+
+> AI生成
