@@ -2,7 +2,7 @@
 
 [工厂自动化类](../_index.md) · [十款索引](./README.md)
 
-> 状态：**首版，未通过 v2.9 全量验收**。范围：Coffee Stain Studios 的 PC 正式版 **1.1.1.0**，2025-06-10 稳定分支上线；不混用 1.1 实验分支、后续 1.2 或主机差异。数值为官方 Wiki 记载的标准配方/建筑规则；公告中直接确认的内容与计算推论分列。 [1.1 稳定版发布公告](https://steamcommunity.com/games/526870/announcements/detail/520841474254835360) · [官方商品页](https://store.steampowered.com/app/526870/Satisfactory/) · [1.1.1.0 补丁记录](https://satisfactory.wiki.gg/wiki/Patch_1.1.1.0)
+> 状态：**✅ 已升级为全量归档（2026-12-25，阶段 C1）**——本页内容已拆分迁移至 [幸福工厂全量档案](../幸福工厂/游戏概览.md)（概览+机制分析 9 篇+数值数据 9 篇+特色文档 2 篇），本页保留为研究底稿与升级前基线快照。范围：Coffee Stain Studios 的 PC 正式版 **1.1.1.0**，2025-06-10 稳定分支上线；不混用 1.1 实验分支、后续 1.2 或主机差异。数值为官方 Wiki 记载的标准配方/建筑规则；公告中直接确认的内容与计算推论分列。 [1.1 稳定版发布公告](https://steamcommunity.com/games/526870/announcements/detail/520841474254835360) · [官方商品页](https://store.steampowered.com/app/526870/Satisfactory/) · [1.1.1.0 补丁记录](https://satisfactory.wiki.gg/wiki/Patch_1.1.1.0)
 
 ## 一、从手工升级变成建造巨型交付系统
 
@@ -90,3 +90,5 @@
 ---
 
 [上一轮](./01-Factorio.md) · [十款索引](./README.md) · [下一轮](./03-Dyson-Sphere-Program.md)
+
+> AI生成
