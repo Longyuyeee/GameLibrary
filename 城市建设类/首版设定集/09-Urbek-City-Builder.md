@@ -1,6 +1,6 @@
 # Urbek City Builder｜GameDocs 游戏设计档案
 
-> **状态：首版专题采集，未全量验收。** Steam PC 本体，定位在开发者公布的 **1.9.2（2025-05-07）**；游戏于 2022-07-13 发售，由 Estudios Kremlinois（后更名 Fridus Studio）开发、RockGame S.A. 发行。付费 DLC、模组及季节活动单列；未运行游戏，住宅半径和生产台账待实机对照。[Steam 本体](https://store.steampowered.com/app/1411740/Urbek_City_Builder/) · [版本公告](https://steamcommunity.com/app/1411740/announcements/) · [Bruno Karelovic 访谈](https://www.gamebusiness.jp/article/2022/07/29/20476.html)
+> **✅ 已升级为全量归档（2026-12-28，阶段 C3）**——本页内容已拆分迁移至 [Urbek 全量档案](../Urbek/游戏概览.md)（概览+机制分析 10 篇+数值数据 9 篇+特色文档 2 篇，含 [邻接阈值学](../Urbek/特色文档/邻接阈值学.md) 独有专题），本页保留为研究底稿与升级前基线快照。原状态：**首版专题采集，未全量验收。** Steam PC 本体，定位在开发者公布的 **1.9.2（2025-05-07）**；游戏于 2022-07-13 发售，由 Estudios Kremlinois（后更名 Fridus Studio）开发、RockGame S.A. 发行。付费 DLC、模组及季节活动单列；未运行游戏，住宅半径和生产台账待实机对照。[Steam 本体](https://store.steampowered.com/app/1411740/Urbek_City_Builder/) · [版本公告](https://steamcommunity.com/app/1411740/announcements/) · [Bruno Karelovic 访谈](https://www.gamebusiness.jp/article/2022/07/29/20476.html)
 
 [城市建设首版索引](./README.md) · [城市建设总览](../_index.md) · [全局采集守则](../../采集策略/GameDocs采集守则.md)
 
@@ -74,3 +74,5 @@ Bruno Karelovic 在 2022 年访谈中区分了长期影响《模拟城市 2000�
 - 对比[放逐之城](./05-Banished.md)：两者都能把具体物资放在抽象预算前；Banished 把劳力、季节和资源储备连在一起，Urbek 还要分辨多种劳动与邻近条件。无货币并不意味着可以互换整套经济模型。
 
 **待补充：** 1.9.2 游戏内住宅演化树、各种资源的精确单位与建筑成本、各设施邻域算法和格数、区域与生物群系差异、政策增益的实值、付费内容及活动的完整增量表。优先围绕一条学校—高中—大学依赖链和一条低密度街区分支，保留失败截图和证据版本；来源互相冲突时，旧数保留在历史栏，不当成 1.9.2 的事实。
+
+> AI生成
