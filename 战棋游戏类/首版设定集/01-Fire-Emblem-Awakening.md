@@ -1,6 +1,6 @@
 # 火焰纹章：觉醒（Fire Emblem: Awakening）｜GameDocs 游戏设计档案
 
-> **首版专题，未全量验收。** Nintendo 3DS 原版；任天堂日本资料列实体首发为 2012-04-19、日版下载为 2013-01-30，英国任天堂列欧洲发行 2013-04-19。本文以欧洲／澳大利亚官方英文电子手册为规则基线，辅以团队访谈和平台公告，不将《if／Fates》、其他系列游戏或旧联网条件套入《觉醒》。未运行游戏；下文对照是待执行方案。[日本商品资料](https://www.nintendo.co.jp/3ds/afej/product/index.html) · [欧洲发行资料](https://www.nintendo.com/en-gb/Games/Nintendo-3DS-games/Fire-Emblem-Awakening-725039.html) · [任天堂电子手册](https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_3ds_2/fire_emblem__awakening_1/ElectronicManual_Nintendo3DS_FireEmblemAwakening_EN.pdf)
+> **✅ 已升级为全量归档（2026-12-28，阶段 C2）**——本页内容已拆分迁移至 [觉醒全量档案](../火焰纹章 觉醒/游戏概览.md)（概览+机制分析 12 篇+数值数据 11 篇+特色文档 4 篇），本页保留为研究底稿与升级前基线快照。原口径：Nintendo 3DS 原版；任天堂日本资料列实体首发为 2012-04-19、日版下载为 2013-01-30，英国任天堂列欧洲发行 2013-04-19。本文以欧洲／澳大利亚官方英文电子手册为规则基线，辅以团队访谈和平台公告，不将《if／Fates》、其他系列游戏或旧联网条件套入《觉醒》。未运行游戏；下文对照是待执行方案。[日本商品资料](https://www.nintendo.co.jp/3ds/afej/product/index.html) · [欧洲发行资料](https://www.nintendo.com/en-gb/Games/Nintendo-3DS-games/Fire-Emblem-Awakening-725039.html) · [任天堂电子手册](https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_3ds_2/fire_emblem__awakening_1/ElectronicManual_Nintendo3DS_FireEmblemAwakening_EN.pdf)
 
 [战棋首版索引](./README.md) · [战棋品类总览](../_index.md) · [全局采集守则](../../采集策略/GameDocs采集守则.md)
 
@@ -83,3 +83,5 @@
 - [陷阵之志](../陷阵之志/游戏概览.md)：前者在小队里着重行动与占格的确定性推演；在《觉醒》里还要把随机触发和跨章失员作为不同层级的成本记录。
 
 **下一批验证项：** 逐章采集胜败条件及增援时序；成对记录同难度的预测值、支援等级与是否触发；建立职业门槛、技能获得和父母／子代条件表；补全各区域的版本日期与在硬件上还能读取的联网菜单。以上都没有用未实测的数字填表；旧目录的「拯救系列」仍保留为历史标题，改由团队回顾给语境。
+
+> AI生成
