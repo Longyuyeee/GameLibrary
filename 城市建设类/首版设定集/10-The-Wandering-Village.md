@@ -1,6 +1,6 @@
 # 漂泊牧歌（The Wandering Village）｜GameDocs 游戏设计档案
 
-> **状态：首版专题档案，未全量验收。** Steam PC 本体，版本锚定 Stray Fawn 公告中的 **1.1.6（2026-06-04）**，不声称已核对安装客户端的最新构建。《最后的利维坦》仅在预览章节出现，不计入本体。以下对照试验是记录方案，不是实机结果。[简中 Steam 商品页](https://store.steampowered.com/app/1121640/The_Wandering_Village/?l=schinese) · [制作组补丁与开发日记](https://steamcommunity.com/app/1121640/announcements/) · [官方媒体资料](https://strayfawnstudio.com/presskit/sheet.php?p=the_wandering_village)
+> **✅ 已升级为全量归档（2026-12-28，阶段 C3）**——本页内容已拆分迁移至 [漂泊牧歌全量档案](../漂泊牧歌/游戏概览.md)（概览+机制分析 10 篇+数值数据 9 篇+特色文档 2 篇，含 [宿主共生学](../漂泊牧歌/特色文档/宿主共生学.md) 独有专题），本页保留为研究底稿与升级前基线快照。原状态：**首版专题档案，未全量验收。** Steam PC 本体，版本锚定 Stray Fawn 公告中的 **1.1.6（2026-06-04）**，不声称已核对安装客户端的最新构建。《最后的利维坦》仅在预览章节出现，不计入本体。以下对照试验是记录方案，不是实机结果。[简中 Steam 商品页](https://store.steampowered.com/app/1121640/The_Wandering_Village/?l=schinese) · [制作组补丁与开发日记](https://steamcommunity.com/app/1121640/announcements/) · [官方媒体资料](https://strayfawnstudio.com/presskit/sheet.php?p=the_wandering_village)
 
 [城市建设首版索引](./README.md) · [城市建设总览](../_index.md) · [全局采集守则](../../采集策略/GameDocs采集守则.md)
 
@@ -83,3 +83,5 @@ Stray Fawn Studio 的媒体资料分列 Philomena Schwab（项目领导、游戏
 - 对比[末日地带 2](./08-Endzone-2.md)：末日地带 2 把车辆与独立定居区连接起来；漂泊牧歌需要先分离“整个定居点随宿主移动”和“村民离开宿主短时探索”两条路径。
 
 **下一次实机核验清单：** 同一构建按模式整理可发命令与回应条件、食物类型与配给结算、本体作物适温和收获损耗、探索行程与实际入库、毒素/寄生物/疲惫的伤害口径。先记单位、版本和面板，再补生态区与生产链全表。Levi 在官方正式发布后另外建立版本样本，不用宣布日期替代可玩版本。
+
+> AI生成
