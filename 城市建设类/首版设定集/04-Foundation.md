@@ -1,6 +1,6 @@
 # Foundation｜GameDocs 城市建设档案
 
-> **首版，未通过 v2.9 全量验收。** Polymorph Games 自研自发的 PC 中世纪建造游戏，以 2025-01-31 退出抢先体验的 **1.0 基础游戏**为发行基线。官方 Wiki 为持续维护的资料，只用来细化同类机制，不将其当前建筑价格、阈值、精确路程套作 1.0 数据。首版不混用旧抢先体验、后续免费更新或 Harvest Festival DLC，未执行实机。[1.0 正式版说明](https://www.polymorph.games/foundation/news/2025/01/31/foundation-full-release/) · [发行方商品页](https://store.steampowered.com/app/690830/Foundation/) · [官方 FAQ](https://www.polymorph.games/foundation/news/faq/)
+> **✅ 已升级为全量归档（2026-12-28，阶段 C3）**——本页内容已拆分迁移至 [Foundation 全量档案](../Foundation/游戏概览.md)（概览+机制分析 10 篇+数值数据 9 篇+特色文档 2 篇，含 [涂绘式规划学](../Foundation/特色文档/涂绘式规划学.md) 独有专题），本页保留为研究底稿与升级前基线快照。原口径：Polymorph Games 自研自发的 PC 中世纪建造游戏，以 2025-01-31 退出抢先体验的 **1.0 基础游戏**为发行基线。官方 Wiki 为持续维护的资料，只用来细化同类机制，不将其当前建筑价格、阈值、精确路程套作 1.0 数据。首版不混用旧抢先体验、后续免费更新或 Harvest Festival DLC，未执行实机。[1.0 正式版说明](https://www.polymorph.games/foundation/news/2025/01/31/foundation-full-release/) · [发行方商品页](https://store.steampowered.com/app/690830/Foundation/) · [官方 FAQ](https://www.polymorph.games/foundation/news/faq/)
 
 ## 一、主循环：规划约束，而不是逐栋排民宅
 
@@ -82,3 +82,5 @@
 **补丁如何改变排障。** 1.12.0.14 为旧存档首页的 Continue 增加启用新装 DLC 的选项；.15 修复加载禁用 DLC 的存档时 Continue 可能不响应。.17 给开节加上最低选择门槛：至少一项饮品、餐食或表演者，并修复厨房有资源仍不工作的情况和节庆开销未进预算的问题；剩余饮品也会保留。.18 修复某些条件下点击建筑可能在旧版本延续的档中罕见崩溃。它们对应不同故障，不构成旧档全部兼容的保证。[开发者 1.12.0.x 公告](https://steamcommunity.com/app/690830/announcements/)
 
 **最小复核（未实测）。** 在无模组、已激活 DLC 的同一 1.12.0.17 或之后版本存档做副本，固定节庆场地、人员与食材。A 档只选杂耍人，B 档加节庆餐食；都选只送材料并记送齐时是否还未开节。开始后记倒计时、餐饮圆环、演出圆环及最终分数。如果 A 能开始，仍不能满足「杂耍＋餐食」的一阶组合；B 满足配置也还需实际拿到 50 分。若界面拒绝任一配置，则先记录按钮状态与提示，不把推导写成实测。这样可拆开「允许开节」「满足要求」「实际达分」三个检查点。
+
+> AI生成
