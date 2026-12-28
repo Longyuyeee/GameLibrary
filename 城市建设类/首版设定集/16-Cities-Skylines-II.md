@@ -1,6 +1,6 @@
-# 都市天际线 2（Cities: Skylines II）｜GameDocs 游戏设计档案
+﻿# 都市天际线 2（Cities: Skylines II）｜GameDocs 游戏设计档案
 
-> **首版专题，未全量验收。** PC 版于 2023-10-24 发售，Colossal Order 首发开发，Paradox Interactive 发行；Iceflake Studios 于 2026 年初接手开发。本页以 2026-11-10 发布的 **PC 1.6.4f1（Seasonal Shift）** 为首版记录基线，第四节补录 **2026-12-02 的 PC 1.7.0f1**，并保留 2023 年设计日志、2024 年 Economy 2.0 与 **1.6.2f1** 的已知变更。未运行游戏，规则出处、演算与待做实验分别标记；不把模组行为、主机平台或预告写成本体正式规则。[PC 上线公告](https://www.paradoxinteractive.com/media/press-releases/paradox-interactive/build-your-world-without-limits-in-cities-skylines-ii-available-now-on-pc) · [开发交接](https://www.paradoxinteractive.com/games/cities-skylines-ii/news/an-update-on-cities-skylines-ii) · [正式补丁总表](https://steamcommunity.com/app/949230/announcements/)
+> **✅ 已升级为全量归档（2026-12-28，阶段 C3）**——本页内容已拆分迁移至 [都市天际线 2 全量档案](../都市天际线2/游戏概览.md)（概览+机制分析 10 篇+数值数据 9 篇+特色文档 2 篇，含 [四维寻路学](../都市天际线2/特色文档/四维寻路学.md) 独有专题），本页保留为研究底稿与升级前基线快照。原状态：**首版专题，未全量验收。** PC 版于 2023-10-24 发售，Colossal Order 首发开发，Paradox Interactive 发行；Iceflake Studios 于 2026 年初接手开发。本页以 2026-11-10 发布的 **PC 1.6.4f1（Seasonal Shift）** 为首版记录基线，第四节补录 **2026-12-02 的 PC 1.7.0f1**，并保留 2023 年设计日志、2024 年 Economy 2.0 与 **1.6.2f1** 的已知变更。未运行游戏，规则出处、演算与待做实验分别标记；不把模组行为、主机平台或预告写成本体正式规则。[PC 上线公告](https://www.paradoxinteractive.com/media/press-releases/paradox-interactive/build-your-world-without-limits-in-cities-skylines-ii-available-now-on-pc) · [开发交接](https://www.paradoxinteractive.com/games/cities-skylines-ii/news/an-update-on-cities-skylines-ii) · [正式补丁总表](https://steamcommunity.com/app/949230/announcements/)
 
 [城市建设首版索引](./README.md) · [城市建设总览](../_index.md) · [全局采集守则](../../采集策略/GameDocs采集守则.md) · [初代独立档案](../都市天际线/游戏概览.md)
 
