@@ -1,6 +1,6 @@
 # 希克斯之歌（Songs of Syx）｜GameDocs 游戏设计档案
 
-> **状态：首版专题，未全量验收。** Gamatron AB 开发与发行，Steam PC 抢先体验于 2020-09-21 上线。本文以 2026-06-15 发布的 **V71 Reign of Terror** 日志为规则基线，不声称所有数值都已核对至每个 V71.x 构建。开发者指出早版存档和不少模组在更新后不兼容。本文没开游戏，算例和实验流程不是实测。[简中 Steam](https://store.steampowered.com/app/1162750/Songs_of_Syx/?l=schinese) · [V71 发行和补丁说明](https://steamcommunity.com/app/1162750/announcements/?l=english) · [Steam 分支元数据（第三方）](https://steamdb.info/app/1162750/depots/)
+> **✅ 已升级为全量归档（2026-12-28，阶段 C3）**——本页内容已拆分迁移至 [希克斯之歌全量档案](../希克斯之歌/游戏概览.md)（概览+机制分析 10 篇+数值数据 9 篇+特色文档 2 篇，含 [万民治理学](../希克斯之歌/特色文档/万民治理学.md) 独有专题），本页保留为研究底稿与升级前基线快照。原状态：**首版专题，未全量验收。** Gamatron AB 开发与发行，Steam PC 抢先体验于 2020-09-21 上线。本文以 2026-06-15 发布的 **V71 Reign of Terror** 日志为规则基线，不声称所有数值都已核对至每个 V71.x 构建。开发者指出早版存档和不少模组在更新后不兼容。本文没开游戏，算例和实验流程不是实测。[简中 Steam](https://store.steampowered.com/app/1162750/Songs_of_Syx/?l=schinese) · [V71 发行和补丁说明](https://steamcommunity.com/app/1162750/announcements/?l=english) · [Steam 分支元数据（第三方）](https://steamdb.info/app/1162750/depots/)
 
 [城市建设首版索引](./README.md) · [城市建设总览](../_index.md) · [全局采集守则](../../采集策略/GameDocs采集守则.md)
 
@@ -78,3 +78,5 @@ Steam 的早期说明由 Jake（Gamatron）自述独立起步，项目从 2015 �
 - 对比[Factorio](../../工厂自动化类/首版设定集/01-Factorio.md)：都能拆解输入、加工与末端占用，但个体照护、公共服务和外交不是可抽象成恒定速率的传送带。
 
 **待补充：** 以明确 V71.x 构建、种子和贸易对象截取报价明细；验证郊区供给、到站节奏、设施取货距离及面包的成本明细；建立全物种、生命阶段、权限和岗位数据表；核对服务、治理与具体房间的参数。保留 V71 发布数字作为原始对照，不能拿后续补丁覆盖成没有历史的数据表。
+
+> AI生成
