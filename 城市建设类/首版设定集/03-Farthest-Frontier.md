@@ -1,6 +1,6 @@
 # 最远的边陲（Farthest Frontier）｜GameDocs 城市建设档案
 
-> **首版，未通过 v2.9 全量验收。** 参考基线为 Crate Entertainment 开发及发行的 PC **v1.0.0** 正式版，2025-10-23 退出抢先体验。不把 v1.1 的改动、后续 DLC 或模组作为规则。站点攻略为官方维护文档而非冻结程序数据；所列例子未经对应补丁实机测量。[官方 1.0 发布](https://forums.crateentertainment.com/t/farthest-frontier-v1-0-is-now-available/149600) · [1.0.0 补丁及热修](https://forums.crateentertainment.com/t/farthest-frontier-v1-0-0-hotfixes/149459) · [官方指南 1.0 更新说明](https://forums.crateentertainment.com/t/game-guide-v1-0-update/147444)
+> **✅ 已升级为全量归档（2026-12-28，阶段 C3）**——本页内容已拆分迁移至 [遥远的边陲全量档案](../遥远的边陲/游戏概览.md)（概览+机制分析 10 篇+数值数据 9 篇+特色文档 2 篇，含 [跨年状态学](../遥远的边陲/特色文档/跨年状态学.md) 独有专题），本页保留为研究底稿与升级前基线快照。原口径：参考基线为 Crate Entertainment 开发及发行的 PC **v1.0.0** 正式版，2025-10-23 退出抢先体验。不把 v1.1 的改动、后续 DLC 或模组作为规则。站点攻略为官方维护文档而非冻结程序数据；所列例子未经对应补丁实机测量。[官方 1.0 发布](https://forums.crateentertainment.com/t/farthest-frontier-v1-0-is-now-available/149600) · [1.0.0 补丁及热修](https://forums.crateentertainment.com/t/farthest-frontier-v1-0-0-hotfixes/149459) · [官方指南 1.0 更新说明](https://forums.crateentertainment.com/t/game-guide-v1-0-update/147444)
 
 ## 一、核心循环：用资源过冬，同时避免消耗下一年的生产力
 
@@ -54,3 +54,5 @@
 - 对照 [火星求生原版发行资料](https://www.paradoxinteractive.com/media/press-releases/press-release/paradox-and-haemimont-start-six-week-countdown-to-surviving-mars)：两作都要求把抽象总量变成具体地点的供给；本作还让食物的品质/保质和曾经的轮作影响多年后收成，而火星求生的典型问题是灾害触发电力或生命保障网络中断。
 - 对照 [海岛大亨 6 官方 PC 手册](https://download.kalypsomedia.com/manuals/Tropico6/original_pdfs/T6_Manual_PC_UK_ONLINE.pdf)：都让货物必须实际移动；本作的末端以过冬、损耗和生活供给为主，海岛样例则是港口回款与贸易外交。优化目标不应沿用同一个“最大出口量”。
 - [v1.1.0 官方补丁](https://forums.crateentertainment.com/t/farthest-frontier-v1-1-0/153834)另有无网格建造的边界说明，[v1.1.1 官方补丁](https://forums.crateentertainment.com/t/farthest-frontier-v1-1-1/154524)新增城镇中心避难命令；二者不纳入 v1.0.0。首版未实测全作物生长与病害表、保质时钟、难度、交易报价、住宅与人口升级门槛。下一轮固定种子和难度做两套错峰对照，并将估收、实际入库、腐坏、成品食物分别截图。
+
+> AI生成
