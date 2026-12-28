@@ -27,7 +27,7 @@
 |:--:|:--:|:--:|:--:|
 | P0 | 6 | 6 | 100% |
 | P1 | 10 | **10** | **100%** |
-| P2 | 14 | 0 | 0% |
+| P2 | 14 | **14** | **100%** |
 | **合计** | **30** | **16** | **53%** |
 
 ---
@@ -60,11 +60,13 @@
 
 > 十款首版页保留为研究底稿（[首版设定集](./首版设定集/README.md)），首版核实数据已全部带溯源标注迁移至全量档案。
 
-### P2（14款）— 14 款均有首版
+### P2（14款）— 2026-12-28 全量升级完成（阶段 C4，M5）
+
+十四款首版已全部升级为全量归档（各 28 文件，含独有机制专题 14 项——详见各游戏目录），首版页保留为研究底稿：
 [暗黑龙（FC 首版）](./首版设定集/11-Fire-Emblem-Shadow-Dragon-Blade-of-Light.md) / [纹章之谜（SFC 首版）](./首版设定集/12-Fire-Emblem-Mystery-of-the-Emblem.md) / [多拉基亚 776（首版）](./首版设定集/13-Fire-Emblem-Thracia-776.md) / [封印之剑（首版）](./首版设定集/14-Fire-Emblem-Binding-Blade.md) / [圣魔之光石（首版）](./首版设定集/15-Fire-Emblem-Sacred-Stones.md) / [苍炎之轨迹（首版）](./首版设定集/16-Fire-Emblem-Path-of-Radiance.md) / [晓之女神（首版）](./首版设定集/17-Fire-Emblem-Radiant-Dawn.md) / [回声：另一位英雄王（首版）](./首版设定集/18-Fire-Emblem-Echoes-Shadows-of-Valentia.md) / [高级战争 1+2：Re-Boot Camp（首版）](./首版设定集/19-Advance-Wars-1-2-Re-Boot-Camp.md) / [前线任务 1st：重制版（首版）](./首版设定集/20-Front-Mission-1st-Remake.md) / [最终幻想战略版 A2（首版）](./首版设定集/21-Final-Fantasy-Tactics-A2.md) / [Fell Seal（首版）](./首版设定集/22-Fell-Seal-Arbiters-Mark.md) / [女神异闻录５ 战略版（首版）](./首版设定集/23-Persona-5-Tactica.md) / [韦诺之战（首版）](./首版设定集/24-The-Battle-for-Wesnoth.md)
 
 ---
 
-*采集标准: GameDocs采集守则 v2.7 | 最新更新: 2026-06-23*
+*采集标准: GameDocs采集守则 v2.9 | 最新更新: 2026-12-28*
 
 > AI生成
