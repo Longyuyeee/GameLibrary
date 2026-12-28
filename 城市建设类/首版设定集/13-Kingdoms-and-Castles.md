@@ -1,6 +1,6 @@
-# 王国与城堡（Kingdoms and Castles）｜GameDocs 游戏设计档案
+﻿# 王国与城堡（Kingdoms and Castles）｜GameDocs 游戏设计档案
 
-> **首版专题，未全量验收。** Steam PC 本体于 2017-07-20 发售；Steam 产品资料列开发及发行方为 Lion Shield, LLC。本文以 2026-11-07 的 **124r3** PC 热修作为水渠和地图的复核基线，另用 2022—2025 年的正式更新追溯各系统的引入。没有运行游戏；公告数据、演算和待做实验分开记录，不把 Steam 补丁号套用到主机版。[Steam 产品资料](https://store.steampowered.com/app/569480/Kingdoms_and_Castles/) · [124r3 与大型地图公告](https://steamcommunity.com/app/569480/allnews/)
+> **✅ 已升级为全量归档（2026-12-28，阶段 C3）**——本页内容已拆分迁移至 [王国与城堡全量档案](../王国与城堡/游戏概览.md)（概览+机制分析 10 篇+数值数据 9 篇+特色文档 2 篇，含 [方块城防学](../王国与城堡/特色文档/方块城防学.md) 独有专题），本页保留为研究底稿与升级前基线快照。原状态：**首版专题，未全量验收。** Steam PC 本体于 2017-07-20 发售；Steam 产品资料列开发及发行方为 Lion Shield, LLC。本文以 2026-11-07 的 **124r3** PC 热修作为水渠和地图的复核基线，另用 2022—2025 年的正式更新追溯各系统的引入。没有运行游戏；公告数据、演算和待做实验分开记录，不把 Steam 补丁号套用到主机版。[Steam 产品资料](https://store.steampowered.com/app/569480/Kingdoms_and_Castles/) · [124r3 与大型地图公告](https://steamcommunity.com/app/569480/allnews/)
 
 [城市建设首版索引](./README.md) · [城市建设总览](../_index.md) · [全局采集守则](../../采集策略/GameDocs采集守则.md)
 
