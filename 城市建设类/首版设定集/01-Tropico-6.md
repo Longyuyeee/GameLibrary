@@ -1,6 +1,6 @@
 # 海岛大亨 6（Tropico 6）｜GameDocs 城市建设档案
 
-> **首版，未通过 v2.9 全量验收。** 档案以 2019 年 PC 原版发行期基础规则为基线，依据 Kalypso PC 手册和基础产品页；不是当前补丁逐项测量。后续免费更新单列，不含 DLC。开发 Limbic Entertainment，发行 Kalypso Media。[产品页](https://www.kalypsomedia.com/product-page/tropico-6) · [Steam 发行页](https://store.steampowered.com/app/492720/Tropico_6/) · [原版 PC 手册](https://download.kalypsomedia.com/manuals/Tropico6/original_pdfs/T6_Manual_PC_UK_ONLINE.pdf)
+> **✅ 已升级为全量归档（2026-12-28，阶段 C3）**——本页内容已拆分迁移至 [海岛大亨 6 全量档案](../海岛大亨6/游戏概览.md)（概览+机制分析 10 篇+数值数据 9 篇+特色文档 2 篇，含 [政治账房学](../海岛大亨6/特色文档/政治账房学.md) 独有专题），本页保留为研究底稿与升级前基线快照。原口径：以 2019 年 PC 原版发行期基础规则为基线，依据 Kalypso PC 手册和基础产品页；不是当前补丁逐项测量。后续免费更新单列，不含 DLC。开发 Limbic Entertainment，发行 Kalypso Media。[产品页](https://www.kalypsomedia.com/product-page/tropico-6) · [Steam 发行页](https://store.steampowered.com/app/492720/Tropico_6/) · [原版 PC 手册](https://download.kalypsomedia.com/manuals/Tropico6/original_pdfs/T6_Manual_PC_UK_ONLINE.pdf)
 
 ## 一、核心循环：有产值，不一定能继续执政
 
@@ -56,3 +56,5 @@
 - 对照 [Anno 1800 官方页](https://www.ubisoft.com/en-us/game/anno/1800)：两者都用岛屿地理条件组织产业；本档强项是政治授权、选举和派系让同一制造方案产生本国执政后果，不把 Anno 的人口阶层和 Tropico 的派系视为同一个系统。
 - 对照 [Frostpunk 官方发行页](https://store.steampowered.com/app/323190/Frostpunk/)：后者将社会规则、求生与持续危机绑定；本作则可用贸易装运、选举、时代更新三个不同节奏交叉形成决策窗口。
 - 未实机测试或穷举建筑、贸易价表、民意公式、桥梁延误、宪法精确效果、DLC 和可修改地图的设置差异。原版手册是发行期设计证据，具体存档仍需版本和难度字段。一轮有效后续实测应首先复盘“有订单无出口”的库存与资金轨迹。
+
+> AI生成
