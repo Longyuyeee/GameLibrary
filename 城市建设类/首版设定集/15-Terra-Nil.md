@@ -1,6 +1,6 @@
-# 伊始之地（Terra Nil）｜GameDocs 游戏设计档案
+﻿# 伊始之地（Terra Nil）｜GameDocs 游戏设计档案
 
-> **首版专题，未全量验收。** Steam 商业版于 2023-03-28 发售，开发栏列 Free Lives 与 Clockwork Acorn，发行方为 Devolver Digital。本文分别采用 2024 年 Vita Nova、2025 年 Heatwave 与后续 PC 热修的规则，并保留公告之间不一致的名称。旧 itch 原型、商业版及不同平台的玩法不能互相套用；下文的桥梁算例和对照流程没有进游戏实测。[Steam 产品页](https://store.steampowered.com/app/1593030/Terra_Nil/) · [Free Lives 资料包](https://freelives.net/terra-nil-press-kit/)
+> **✅ 已升级为全量归档（2026-12-28，阶段 C3）**——本页内容已拆分迁移至 [伊始之地全量档案](../伊始之地/游戏概览.md)（概览+机制分析 10 篇+数值数据 9 篇+特色文档 2 篇，含 [撤收路径学](../伊始之地/特色文档/撤收路径学.md) 独有专题），本页保留为研究底稿与升级前基线快照。原状态：**首版专题，未全量验收。** Steam 商业版于 2023-03-28 发售，开发栏列 Free Lives 与 Clockwork Acorn，发行方为 Devolver Digital。本文分别采用 2024 年 Vita Nova、2025 年 Heatwave 与后续 PC 热修的规则，并保留公告之间不一致的名称。旧 itch 原型、商业版及不同平台的玩法不能互相套用；下文的桥梁算例和对照流程没有进游戏实测。[Steam 产品页](https://store.steampowered.com/app/1593030/Terra_Nil/) · [Free Lives 资料包](https://freelives.net/terra-nil-press-kit/)
 
 [城市建设首版索引](./README.md) · [城市建设总览](../_index.md) · [全局采集守则](../../采集策略/GameDocs采集守则.md)
 
