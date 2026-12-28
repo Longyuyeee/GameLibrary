@@ -1,6 +1,6 @@
-# 王权 2：幻想王国（Majesty 2）｜GameDocs 游戏设计档案
+﻿# 王权 2：幻想王国（Majesty 2）｜GameDocs 游戏设计档案
 
-> **首版专题，未全量验收。** 1C:InoCo 开发，Paradox Interactive 发行。Steam 把 PC 本体日期标为 2009-09-17；本页区分本体手册、2010 年 1.3 补丁、三款扩展与 2011 年 Collection 合集，不混用初代或现行网络能力。规则按手册、官方授权攻略与发行公告记录；未运行游戏或测试多人。[Steam 本体](https://store.steampowered.com/app/25980/Majesty_2/) · [Paradox 合集](https://www.paradoxinteractive.com/games/majesty-2-collection/about) · [续作手册](https://store.steampowered.com/manual/25980)
+> **✅ 已升级为全量归档（2026-12-28，阶段 C3）**——本页内容已拆分迁移至 [王权 2 全量档案](../王权2/游戏概览.md)（概览+机制分析 10 篇+数值数据 9 篇+特色文档 2 篇，含 [旗帜市场学](../王权2/特色文档/旗帜市场学.md) 独有专题），本页保留为研究底稿与升级前基线快照。原状态：**首版专题，未全量验收。** 1C:InoCo 开发，Paradox Interactive 发行。Steam 把 PC 本体日期标为 2009-09-17；本页区分本体手册、2010 年 1.3 补丁、三款扩展与 2011 年 Collection 合集，不混用初代或现行网络能力。规则按手册、官方授权攻略与发行公告记录；未运行游戏或测试多人。[Steam 本体](https://store.steampowered.com/app/25980/Majesty_2/) · [Paradox 合集](https://www.paradoxinteractive.com/games/majesty-2-collection/about) · [续作手册](https://store.steampowered.com/manual/25980)
 
 [城市建设首版索引](./README.md) · [城市建设总览](../_index.md) · [全局采集守则](../../采集策略/GameDocs采集守则.md) · [初代独立档案](../王权幻想王国/游戏概览.md)
 
