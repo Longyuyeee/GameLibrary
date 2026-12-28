@@ -1,6 +1,6 @@
 # 火焰纹章：圣战之系谱（Fire Emblem: Genealogy of the Holy War）｜GameDocs 游戏设计档案
 
-> **首版专题，未全量验收。** 规则以日版 Super Famicom 原作（1996-05-14）及任天堂日本 Virtual Console 指南／电子手册为基线。任天堂公布本作于 2021-05-26 加入日区 Super Famicom Nintendo Switch Online，平台的暂停、回退或额外存档不视为原作规则。本文未运行游戏；正文只说明代际结构，不展开具体剧情结局。[原作说明](https://www.nintendo.co.jp/wii/vc/vc_fes/vc_fes_01.html) · [任天堂电子手册](https://www.nintendo.co.jp/data/software/manual/27023.pdf) · [日区 NSO 追加公告](https://www.nintendo.com/jp/topics/article/63fe2575-198d-4715-a04d-bb33503f38d2)
+> **✅ 已升级为全量归档（2026-12-28，阶段 C2）**——本页内容已拆分迁移至 [圣战之系谱全量档案](../火焰纹章 圣战之系谱/游戏概览.md)（概览+机制分析 12 篇+数值数据 11 篇+特色文档 4 篇），本页保留为研究底稿与升级前基线快照。原口径：规则以日版 Super Famicom 原作（1996-05-14）及任天堂日本 Virtual Console 指南／电子手册为基线。任天堂公布本作于 2021-05-26 加入日区 Super Famicom Nintendo Switch Online，平台的暂停、回退或额外存档不视为原作规则。本文未运行游戏；正文只说明代际结构，不展开具体剧情结局。[原作说明](https://www.nintendo.co.jp/wii/vc/vc_fes/vc_fes_01.html) · [任天堂电子手册](https://www.nintendo.co.jp/data/software/manual/27023.pdf) · [日区 NSO 追加公告](https://www.nintendo.com/jp/topics/article/63fe2575-198d-4715-a04d-bb33503f38d2)
 
 [战棋首版索引](./README.md) · [战棋品类总览](../_index.md) · [全局采集守则](../../采集策略/GameDocs采集守则.md) · [与《觉醒》对照](./01-Fire-Emblem-Awakening.md)
 
@@ -76,3 +76,5 @@
 - [《王权 2》](../../城市建设类/首版设定集/17-Majesty-2.md) 同样可从「金币掌握在谁手里」理解反馈。《王权 2》还涉及国王怎样以悬赏影响自主角色，与本作由玩家直接发出单位指令不同。
 
 旧策略所说「超大地图」「多代继承」「血统系统」仍保留，专题第一页补了可验证的执行规则；「老玩家公认设计巅峰」保存为旧目录主观评价，不当作可核统计。后续要补：逐章敌城次序和防守窗口、武器与骑乘移动数据、斗技场等级和逐场金／经验、修理与转卖价、转职最低等级实机截图、完整圣血与技能／道具继承表。优先将官方能证实的规则与不同版本下的脚本结果分栏，不以攻略概括覆盖现有文献。
+
+> AI生成
