@@ -1,6 +1,6 @@
 # Dorfromantik｜GameDocs 游戏设计档案
 
-> **状态：首版专题，未全量验收。** 范围：Toukana Interactive 开发与发行的 Steam 电子本体，锚定开发者于 2026-07-09 公布的 PC 1.2.3。经典局、难度变体和自定义试验分开。没有运行游戏，不把下方纸面案例当成实测，也不采用桌游计分替代电子版。[电子版 Steam](https://store.steampowered.com/app/1455840/Dorfromantik/) · [1.2.3 开发公告归档](https://steamcommunity.com/app/1455840/allnews/?l=koreana) · [Toukana 媒体资料](https://www.toukana.com/dorfromantik/presskit)
+> **✅ 已升级为全量归档（2026-12-28，阶段 C3）**——本页内容已拆分迁移至 [Dorfromantik 全量档案](../Dorfromantik/游戏概览.md)（概览+机制分析 10 篇+数值数据 9 篇+特色文档 2 篇，含 [闭合拓扑学](../Dorfromantik/特色文档/闭合拓扑学.md) 独有专题），本页保留为研究底稿与升级前基线快照。原状态：**首版专题，未全量验收。** 范围：Toukana Interactive 开发与发行的 Steam 电子本体，锚定开发者于 2026-07-09 公布的 PC 1.2.3。经典局、难度变体和自定义试验分开。没有运行游戏，不把下方纸面案例当成实测，也不采用桌游计分替代电子版。[电子版 Steam](https://store.steampowered.com/app/1455840/Dorfromantik/) · [1.2.3 开发公告归档](https://steamcommunity.com/app/1455840/allnews/?l=koreana) · [Toukana 媒体资料](https://www.toukana.com/dorfromantik/presskit)
 
 [城市建设首版索引](./README.md) · [城市建设总览](../_index.md) · [全局采集守则](../../采集策略/GameDocs采集守则.md)
 
@@ -81,3 +81,5 @@ Toukana 在媒体资料中把项目追溯到柏林应用技术大学 HTW Berlin�
 - 对比 [Factorio](../../工厂自动化类/首版设定集/01-Factorio.md)：可以借管好接口的思路比较未来扩展空间，但不应该用单位时间吞吐替代“能不能把下一片接上”。
 
 **待补充：** 在 1.2.3 教程与经典档逐项记录边匹配、完美拼合、旗标和任务的分数与牌堆实际回补，尤其注意同时完成多个目标、危险边不合法、撤销前后和特定任务类型。补充任务范围、起手堆及系列挑战时，保留真实截图、模式、构建与局面，避免外观标签、社区旧数值和桌游条目冲掉电子版的数据。
+
+> AI生成
