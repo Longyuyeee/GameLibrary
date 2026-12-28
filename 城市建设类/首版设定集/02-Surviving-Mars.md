@@ -1,6 +1,6 @@
 # 火星求生（Surviving Mars）｜GameDocs 城市建设档案
 
-> **首版，未通过 v2.9 全量验收。** 以 Haemimont Games 开发、Paradox Interactive 发行的 2018 年 PC 原版为对象。以 2018 年 9 月 26 日 **Sagan 免费更新**作为灾害、仓储与电网规则的明示基线，发售前日志只用来说明设计目标。2019 年 Green Planet / Armstrong 和后来的 Surviving Mars: Relaunched 另列，不并入基线。没有执行游戏或读取具体存档。[原版发售公告](https://www.paradoxinteractive.com/media/press-releases/press-release/paradox-and-haemimont-start-six-week-countdown-to-surviving-mars) · [Sagan 公告归档](https://store.steampowered.com/news/posts/?appids=464920&enddate=1541428350&feed=steam_community_announcements)
+> **✅ 已升级为全量归档（2026-12-28，阶段 C3）**——本页内容已拆分迁移至 [火星求生全量档案](../火星求生/游戏概览.md)（概览+机制分析 10 篇+数值数据 9 篇+特色文档 2 篇，含 [连通性生存学](../火星求生/特色文档/连通性生存学.md) 独有专题），本页保留为研究底稿与升级前基线快照。原口径：以 Haemimont Games 开发、Paradox Interactive 发行的 2018 年 PC 原版为对象。以 2018 年 9 月 26 日 **Sagan 免费更新**作为灾害、仓储与电网规则的明示基线，发售前日志只用来说明设计目标。2019 年 Green Planet / Armstrong 和后来的 Surviving Mars: Relaunched 另列，不并入基线。没有执行游戏或读取具体存档。[原版发售公告](https://www.paradoxinteractive.com/media/press-releases/press-release/paradox-and-haemimont-start-six-week-countdown-to-surviving-mars) · [Sagan 公告归档](https://store.steampowered.com/news/posts/?appids=464920&enddate=1541428350&feed=steam_community_announcements)
 
 ## 一、核心循环：先把需求做出来，再把人接过来
 
@@ -56,3 +56,5 @@
 - 对照 [Frostpunk](https://store.steampowered.com/app/323190/Frostpunk/)：两者将安全基础设施视作持续开销；Frostpunk 商品页强调热源和社会法令，火星求生原版的特点是电、水、氧与有覆盖边界的机器人维护网络，需要分层排故而不是把所有危险化为同一个温度指标。
 - 对照 [Tropico 6](https://www.kalypsomedia.com/product-page/tropico-6)：两者都依赖一次次外部往来，但火星求生的补给行为服务临时建材和生存需求，不能像岛屿经济那样用选举和长期贸易谈判替代断供后的实体储备。
 - 首版未验收全部赞助方、神秘事件、难度与地图组合、维护精确周期、矿藏精确产出、穹顶容量和地产售价。下一轮应在可明确识别的 Sagan 存档各观察一场晴转尘暴与其他灾种；给设备、储备、连通、事故时间逐项截证，再按 DLC 或新版分表。
+
+> AI生成
